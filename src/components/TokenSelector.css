@@ -1,0 +1,114 @@
+.token-selector {
+  position: relative;
+  width: 100%;
+}
+
+.token-select-button {
+  width: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0.875rem 1rem;
+  background: #0a0a0a;
+  border: 1px solid #1a1a1a;
+  border-radius: 12px;
+  color: #ffffff;
+  font-size: 0.95rem;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+.token-select-button:hover:not(.disabled) {
+  border-color: #3b82f6;
+  background: #0a0a0a;
+  box-shadow: 0 0 0 3px rgba(59, 130, 246, 0.1);
+}
+
+.token-select-button:focus {
+  outline: none;
+  border-color: #3b82f6;
+  box-shadow: 0 0 0 3px rgba(59, 130, 246, 0.1);
+}
+
+.token-select-button.disabled {
+  opacity: 0.3;
+  cursor: not-allowed;
+}
+
+.token-select-content {
+  display: flex;
+  align-items: center;
+  gap: 0.625rem;
+}
+
+.token-logo-img {
+  width: 20px;
+  height: 20px;
+  object-fit: contain;
+  display: block;
+}
+
+.token-symbol {
+  font-weight: 500;
+  font-size: 0.95rem;
+  letter-spacing: -0.01em;
+}
+
+.dropdown-arrow {
+  color: #666666;
+  transition: transform 0.2s;
+  font-size: 0.875rem;
+}
+
+.token-select-button:hover .dropdown-arrow {
+  color: #3b82f6;
+}
+
+.token-dropdown {
+  position: absolute;
+  top: calc(100% + 0.5rem);
+  left: 0;
+  right: 0;
+  background: #0a0a0a;
+  border: 1px solid #1a1a1a;
+  border-radius: 12px;
+  overflow: hidden;
+  z-index: 1000;
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.8);
+}
+
+.token-option {
+  width: 100%;
+  display: flex;
+  align-items: center;
+  gap: 0.625rem;
+  padding: 0.75rem 1rem;
+  background: transparent;
+  border: none;
+  color: #ffffff;
+  font-size: 0.9rem;
+  cursor: pointer;
+  transition: background 0.15s ease;
+  position: relative;
+}
+
+.token-option:hover {
+  background: rgba(59, 130, 246, 0.1);
+}
+
+.token-option.selected {
+  background: rgba(59, 130, 246, 0.15);
+}
+
+.token-option .token-symbol {
+  flex: 1;
+  text-align: left;
+  font-weight: 500;
+  letter-spacing: -0.01em;
+}
+
+.check-icon {
+  color: #3b82f6;
+  margin-left: auto;
+  font-size: 0.875rem;
+}

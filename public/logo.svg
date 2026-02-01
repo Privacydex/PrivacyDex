@@ -1,0 +1,22 @@
+<svg viewBox="0 0 1024 1024" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="chainGradient" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#00FFA3;stop-opacity:1" />
+      <stop offset="50%" style="stop-color:#03E1FF;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#DC1FFF;stop-opacity:1" />
+    </linearGradient>
+  </defs>
+  
+  <!-- Chain link design -->
+  <path d="M 650 250 Q 750 250 800 300 Q 850 350 850 450 Q 850 550 800 600 Q 750 650 650 650 L 550 650 Q 500 650 475 625 Q 450 600 450 550 L 450 500" 
+        fill="none" 
+        stroke="url(#chainGradient)" 
+        stroke-width="120" 
+        stroke-linecap="round"/>
+  
+  <path d="M 374 774 Q 274 774 224 724 Q 174 674 174 574 Q 174 474 224 424 Q 274 374 374 374 L 474 374 Q 524 374 549 399 Q 574 424 574 474 L 574 524" 
+        fill="none" 
+        stroke="url(#chainGradient)" 
+        stroke-width="120" 
+        stroke-linecap="round"/>
+</svg>
